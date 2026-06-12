@@ -1,0 +1,50 @@
+[
+  {
+    "username": "admin",
+    "password": "123",
+    "role": "admin",
+    "name": "Sri M. Hari Narayanan, IAS",
+    "designation": "District Collector & Magistrate, Visakhapatnam",
+    "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150"
+  },
+  {
+    "username": "mandal_bheemili",
+    "password": "123",
+    "role": "mandal",
+    "name": "K. Srinivasa Rao",
+    "designation": "Tahsildar (Mandal Revenue Officer)",
+    "mandal": "Bheemunipatnam",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150"
+  },
+  {
+    "username": "mandal_gajuwaka",
+    "password": "123",
+    "role": "mandal",
+    "name": "P. Appala Naidu",
+    "designation": "Tahsildar (Mandal Revenue Officer)",
+    "mandal": "Gajuwaka",
+    "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150"
+  },
+  {
+    "username": "citizen_ramesh",
+    "password": "123",
+    "role": "citizen",
+    "name": "Ramesh Kumar",
+    "designation": "Resident Citizen",
+    "mandal": "Bheemunipatnam",
+    "village": "Chippada",
+    "phone": "9876543210",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150"
+  },
+  {
+    "username": "citizen_lakshmi",
+    "password": "123",
+    "role": "citizen",
+    "name": "Lakshmi Devi",
+    "designation": "Resident Citizen",
+    "mandal": "Gajuwaka",
+    "village": "Kanithi",
+    "phone": "9876543211",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150"
+  }
+]
